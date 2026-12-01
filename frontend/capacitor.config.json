@@ -1,0 +1,9 @@
+{
+  "appId": "com.estoria.goa",
+  "appName": "Estoria",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
