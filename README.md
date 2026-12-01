@@ -170,3 +170,5 @@ dsa project/
 - **No external black-box libraries for core algorithms**: The Trie, K-D Tree, Binary Heap, Dijkstra Graph, Hash Table, and Logistic Regression with Gradient Descent are all hand-crafted in pure Python.
 - **Demonstrates algorithmic selection**: Explains why specific data structures were chosen based on time/space trade-offs (e.g. why a K-D Tree outperforms a flat Euclidean scan, why a Trie outperforms linear regex search).
 - **Interactive Visualizations**: React UI visually demonstrates how each data structure behaves with live counters and animations.
+#   D s a _ p r o j e c t  
+ 
